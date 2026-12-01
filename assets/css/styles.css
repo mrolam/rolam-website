@@ -507,6 +507,7 @@ html.js .hero .sun { opacity: 0; }
 }
 .artist-photo img.photo-rhi { object-position: 58% 18%; }
 .artist-photo img.photo-preciosa { object-position: 50% 18%; }
+.artist-photo img.photo-shredy { object-position: 50% 20%; }
 .artist-link {
   font-size: 0.72rem;
   font-weight: 600;
@@ -530,6 +531,7 @@ html.js .hero .sun { opacity: 0; }
   .artist-photo img { aspect-ratio: 4 / 5; max-height: 28rem; width: 100%; object-position: 50% 15%; }
   .artist-photo img.photo-rhi { object-position: 58% 12%; }
   .artist-photo img.photo-preciosa { object-position: 50% 12%; }
+  .artist-photo img.photo-shredy { object-position: 50% 16%; }
 }
 
 /* Look for + contact — disco night */
