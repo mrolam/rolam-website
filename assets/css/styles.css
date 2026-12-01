@@ -445,8 +445,14 @@ html.js .hero .sun { opacity: 0; }
 .artists h2 { color: var(--ink); }
 .artists .intro {
   margin: 0 0 2.25rem;
-  max-width: 28rem;
+  max-width: 44rem;
   color: var(--ink);
+}
+
+.artist-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
 }
 
 .artist-card {
@@ -493,6 +499,14 @@ html.js .hero .sun { opacity: 0; }
 .artist-body .rule { margin-bottom: 1.15rem; }
 .artist-body p { margin: 0 0 0.85rem; color: var(--ink); }
 .artist-body p:last-of-type { margin-bottom: 1.35rem; }
+.artist-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.15rem;
+  align-self: flex-start;
+}
+.artist-photo img.photo-rhi { object-position: 58% 18%; }
+.artist-photo img.photo-preciosa { object-position: 50% 18%; }
 .artist-link {
   font-size: 0.72rem;
   font-weight: 600;
@@ -514,6 +528,8 @@ html.js .hero .sun { opacity: 0; }
 @media (max-width: 800px) {
   .artist-card { grid-template-columns: 1fr; }
   .artist-photo img { aspect-ratio: 4 / 5; max-height: 28rem; width: 100%; object-position: 50% 15%; }
+  .artist-photo img.photo-rhi { object-position: 58% 12%; }
+  .artist-photo img.photo-preciosa { object-position: 50% 12%; }
 }
 
 /* Look for + contact — disco night */
